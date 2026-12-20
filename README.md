@@ -1,7 +1,6 @@
 # Small Object Detection Using YOLOv8: Baseline vs Fine Tuned
 
-AI 375 Computer Vision, Assignment 2
-Author: Hasnain Fareed, BS Artificial Intelligence, University of Management and Technology, Lahore
+
 
 This project compares the pretrained YOLOv8n model (baseline) with a version fine tuned on the VisDrone2019 DET dataset. The goal is to see whether fine tuning improves detection of small objects in drone images.
 
@@ -20,11 +19,11 @@ Both models use yolov8n at image size 640 and were evaluated on the same 1,610 t
 
 Inference time is the model forward pass per image on an NVIDIA L4 GPU during batch evaluation. FPS is 1000 divided by that time.
 
-![Metric comparison](outputs_yolov8/comparison_bar.png)
+![Metric comparison](comparison_bar.png)
 
-![Loss curves](outputs_yolov8/loss_curves.png)
+![Loss curves](loss_curves.png)
 
-![Five test images: ground truth, baseline, fine tuned](outputs_yolov8/five_image_comparison.png)
+![Five test images: ground truth, baseline, fine tuned](five_image_comparison.png)
 
 ### Important note about the baseline
 
